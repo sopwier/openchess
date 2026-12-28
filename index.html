@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OpenChess</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body data-theme="slate">
-  <header class="navbar">
-    <div class="brand">OpenChess</div>
-    <div class="theme-picker">
+  <header class="topbar">
+    <h1>OpenChess</h1>
+    <div class="theme-wrap">
       <label for="theme-select">Theme</label>
       <select id="theme-select">
         <option value="slate">Slate</option>
@@ -19,32 +19,32 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="board-section">
-      <div id="status-bar" class="status-bar">Ready to play</div>
-      <div id="chessboard" class="chessboard" aria-label="Chessboard"></div>
+  <main class="layout">
+    <section class="board-area">
+      <div id="status" class="status">White to move</div>
+      <div id="board" class="board" aria-label="Chessboard"></div>
     </section>
 
-    <aside class="sidebar">
-      <div class="panel">
-        <h2>Play</h2>
-        <button id="btn-play" class="btn primary">Play Online</button>
-        <button id="btn-bot" class="btn">Play vs Bot</button>
-        <button id="btn-challenge" class="btn">Challenge a Friend</button>
-        <button id="btn-reset" class="btn secondary">Reset Board</button>
-        <p id="invite-feedback" class="feedback"></p>
+    <aside class="controls">
+      <div class="card">
+        <h2>Game Modes</h2>
+        <button id="play-btn" class="btn primary">Play</button>
+        <button id="challenge-btn" class="btn">Challenge a Friend</button>
+        <button id="bot-btn" class="btn">Bot</button>
+        <button id="reset-btn" class="btn">Reset</button>
+        <p id="link-info" class="link-info"></p>
       </div>
 
-      <div class="panel">
+      <div class="card">
         <h2>Coach</h2>
-        <p id="coach-tip" class="coach-tip">
-          Control the center squares (e4, d4, e5, d5) early in the game to give your pieces more space.
+        <p id="coach-text" class="coach-text">
+          Control the center squares early to give your pieces more mobility.
         </p>
-        <button id="btn-next-tip" class="btn secondary">Next Tip</button>
+        <button id="tip-btn" class="btn">Next Tip</button>
       </div>
     </aside>
   </main>
 
   <script src="index.js"></script>
 </body>
-</html>>
+</html>
