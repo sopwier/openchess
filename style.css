@@ -109,12 +109,22 @@ select {
 
 .square.light {
     background: var(--light);
-    color: #111111;
 }
 
 .square.dark {
     background: var(--dark);
+}
+
+.piece-white {
+    color: #ffffff;
+    text-shadow:
+    0 0 2px #000000,
+    0 1px 2px #000000;
+}
+
+.piece-black {
     color: #111111;
+    text-shadow: 0 0 1px rgba(255, 255, 255, 0.35);
 }
 
 .square.selected {
