@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenChess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="slate">
+  <header class="navbar">
+    <div class="brand">OpenChess</div>
+    <div class="theme-picker">
+      <label for="theme-select">Theme</label>
+      <select id="theme-select">
+        <option value="slate">Slate</option>
+        <option value="classic">Classic</option>
+        <option value="forest">Forest</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="board-section">
+      <div id="status-bar" class="status-bar">Ready to play</div>
+      <div id="chessboard" class="chessboard" aria-label="Chessboard"></div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="panel">
+        <h2>Play</h2>
+        <button id="btn-play" class="btn primary">Play Online</button>
+        <button id="btn-bot" class="btn">Play vs Bot</button>
+        <button id="btn-challenge" class="btn">Challenge a Friend</button>
+        <button id="btn-reset" class="btn secondary">Reset Board</button>
+        <p id="invite-feedback" class="feedback"></p>
+      </div>
+
+      <div class="panel">
+        <h2>Coach</h2>
+        <p id="coach-tip" class="coach-tip">
+          Control the center squares (e4, d4, e5, d5) early in the game to give your pieces more space.
+        </p>
+        <button id="btn-next-tip" class="btn secondary">Next Tip</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>>
